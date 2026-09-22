@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Farm and Fun</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- AOS -->
+    <link
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+        rel="stylesheet"
+    />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                🌱 farm-and-fun
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="what-we-do.html">What We Do</a></li>
+                <li><a href="get-involved.html">Get Involved</a></li>
+                <li><a href="legal.html">Legal & Resources</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">
+                    <i data-lucide="moon"></i>
+                </button>
+
+                <button id="menuToggle" class="menu-btn" aria-label="Open menu">
+                    <i data-lucide="menu"></i>
+                </button>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <!-- <video
+            autoplay
+            muted
+            loop
+            playsinline
+            class="hero-video"
+        >
+            <source
+                src="assets/farm-video.mp4"
+                type="video/mp4"
+            >
+        </video> -->
+
+        <div class="hero-fallback"></div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <span class="hero-badge">
+                Cultivating Opportunity
+            </span>
+
+            <h1>
+                We Are Agri-Culture.<br>
+                Redefining the Future of Farming.
+            </h1>
+
+            <p>
+                Inspiring, educating, and connecting Kenyan youth
+                through media, events and community.
+            </p>
+
+            <a href="#newsletter" class="primary-btn">
+                Join The Movement
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- COUNTERS -->
+    <section class="stats">
+
+        <div class="container stats-grid">
+
+            <div class="stat-card" data-aos="fade-up">
+                <h2 class="counter" data-target="25000">0</h2>
+                <p>Podcast Listeners</p>
+            </div>
+
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                <h2 class="counter" data-target="12000">0</h2>
+                <p>Youth Reached</p>
+            </div>
+
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                <h2 class="counter" data-target="80">0</h2>
+                <p>Events Hosted</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PILLARS -->
+    <section id="pillars" class="pillars">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>Our Mission</span>
+                <h2>The Three Pillars</h2>
+            </div>
+
+            <div class="pillar-grid">
+
+                <div class="pillar-card" data-aos="fade-up">
+
+                    <i data-lucide="mic"></i>
+
+                    <h3>Media & Content</h3>
+
+                    <p>
+                        Podcasts, stories and digital media that amplify
+                        agriculture and the people shaping its future.
+                    </p>
+
+                    <a href="what-we-do.html" class="primary-btn">
+                        Explore Our Media
+                    </a>
+
+                </div>
+
+                <div class="pillar-card" data-aos="fade-up" data-aos-delay="100">
+
+                    <i data-lucide="sprout"></i>
+
+                    <h3>Training & Workshops</h3>
+
+                    <p>
+                        Practical learning experiences, campus tours and
+                        mentorship for the next generation.
+                    </p>
+
+                    <a href="what-we-do.html" class="primary-btn">
+                        View Trainings
+                    </a>
+
+                </div>
+
+                <div class="pillar-card" data-aos="fade-up" data-aos-delay="200">
+
+                    <i data-lucide="users"></i>
+
+                    <h3>Community & Events</h3>
+
+                    <p>
+                        Bringing young people together to learn, connect,
+                        celebrate and grow.
+                    </p>
+
+                    <a href="get-involved.html" class="primary-btn">
+                        Join The Movement
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PODCAST -->
+    <section id="podcast" class="podcast-section">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>Podcast</span>
+                <h2>Latest Episodes</h2>
+            </div>
+
+            <div class="carousel">
+
+                <div class="carousel-track">
+
+                    <div class="podcast-card">
+
+                        <iframe
+                            src="https://www.youtube.com/embed/jfKfPfyJRdk"
+                            allowfullscreen>
+                        </iframe>
+
+                        <h4>Episode 01</h4>
+
+                    </div>
+
+                    <div class="podcast-card">
+
+                        <iframe
+                            src="https://open.spotify.com/embed/episode/7makk4oTQel546B0PZlDM5"
+                            allowfullscreen>
+                        </iframe>
+
+                        <h4>Episode 02</h4>
+
+                    </div>
+
+                    <div class="podcast-card">
+
+                        <iframe
+                            src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                            allowfullscreen>
+                        </iframe>
+
+                        <h4>Episode 03</h4>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>Gallery</span>
+                <h2>Moments That Matter</h2>
+            </div>
+
+            <div class="gallery-grid">
+
+                <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80" alt="Farm">
+                <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=800&q=80" alt="Workshop">
+                <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80" alt="Community">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EVENT -->
+    <section id="events" class="events">
+
+        <div class="container">
+
+            <div class="event-card">
+
+                <div>
+                    <span>NEXT EVENT</span>
+                    <h2>Chill-Out Friday</h2>
+                    <p>
+                        November 28, 2026 | Nairobi
+                    </p>
+                </div>
+
+                <button class="primary-btn">
+                    Get Tickets
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section id="newsletter" class="newsletter">
+
+        <div class="container">
+
+            <h2>
+                Join The Weekly Newsletter
+            </h2>
+
+            <p>
+                Stories, opportunities and events delivered weekly.
+            </p>
+
+            <form id="newsletterForm">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <button>
+                    Subscribe
+                </button>
+
+            </form>
+
+            <div id="successMessage"></div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Farm-and-Fun
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
