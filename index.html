@@ -31,7 +31,7 @@
             </a>
 
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="what-we-do.html">What We Do</a></li>
                 <li><a href="get-involved.html">Get Involved</a></li>
@@ -40,16 +40,26 @@
 
             <div class="nav-actions">
 
-                <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">
-                    <i data-lucide="moon"></i>
+                <button
+                    id="themeToggle"
+                    class="theme-btn"
+                    type="button"
+                    aria-label="Toggle colour theme"
+                    aria-pressed="false">
+                    <i data-lucide="moon" aria-hidden="true"></i>
                 </button>
 
-                <button id="menuToggle" class="menu-btn" aria-label="Open menu">
-                    <i data-lucide="menu"></i>
+                <button
+                    id="menuToggle"
+                    class="menu-btn"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                    <i data-lucide="menu" aria-hidden="true"></i>
                 </button>
 
             </div>
-
         </div>
     </nav>
 
@@ -144,7 +154,7 @@
                         agriculture and the people shaping its future.
                     </p>
 
-                    <a href="what-we-do.html" class="primary-btn">
+                    <a href="what-we-do.html" class="btn primary-btn">
                         Explore Our Media
                     </a>
 
@@ -309,17 +319,19 @@
 
                 <input
                     type="email"
-                    placeholder="Enter your email"
-                    required
-                >
+                    id="newsletterEmail"
+                    name="email"
+                    placeholder="Enter your email address"
+                    autocomplete="email"
+                    required>
 
-                <button>
+                <button type="submit" class="btn btn-gold">
                     Subscribe
                 </button>
 
             </form>
 
-            <div id="successMessage"></div>
+            <div id="successMessage" role="status" aria-live="polite"></div>
 
         </div>
 

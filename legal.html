@@ -40,18 +40,29 @@
             <li><a href="about.html">About Us</a></li>
             <li><a href="what-we-do.html">What We Do</a></li>
             <li><a href="get-involved.html">Get Involved</a></li>
-            <li><a href="legal.html">Legal & Resources</a></li>
+            <li><a href="legal.html" class="active" aria-current="page">Legal & Resources</a></li>
 
         </ul>
 
         <div class="nav-actions">
 
-            <button id="themeToggle" class="theme-btn">
-                <i data-lucide="moon"></i>
+            <button
+                id="themeToggle"
+                class="theme-btn"
+                type="button"
+                aria-label="Toggle colour theme"
+                aria-pressed="false">
+                <i data-lucide="moon" aria-hidden="true"></i>
             </button>
 
-            <button id="menuToggle" class="menu-btn">
-                <i data-lucide="menu"></i>
+            <button
+                id="menuToggle"
+                class="menu-btn"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
+                <i data-lucide="menu" aria-hidden="true"></i>
             </button>
 
         </div>
