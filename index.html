@@ -19,6 +19,10 @@
         href="https://unpkg.com/aos@2.3.4/dist/aos.css"
         rel="stylesheet"
     />
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+
 </head>
 <body>
 
@@ -26,8 +30,11 @@
     <nav class="navbar">
         <div class="nav-container">
 
-            <a href="index.html" class="logo">
-                🌱 farm-and-fun
+            <a href="index.html" class="logo"
+               aria-label="Farm and Fun Academy home">
+                <img src="assets/logo.svg"
+                     alt="Farm and Fun Academy"
+                     class="logo-img">
             </a>
 
             <ul class="nav-links" id="navLinks">
@@ -338,11 +345,19 @@
     </section>
 
     <footer>
-        © 2026 Farm-and-Fun
+        <div class="footer-brand">
+            <img
+                src="assets/logo.svg"
+                alt="Farm and Fun Academy"
+                class="footer-logo"
+            >
+
+            <p>© 2026 Farm-and-Fun</p>
+        </div>
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-    <script src="main.js"></script>
+    <script src="main.js" defer></script>
 
 </body>
 </html>

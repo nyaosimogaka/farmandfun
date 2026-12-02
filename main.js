@@ -112,123 +112,78 @@ if (themeToggle) {
 }
 
 
-// ------------------------------------------
-// MOBILE NAVIGATION
-// ------------------------------------------
+/* =====================================================
+   MOBILE NAVIGATION
+===================================================== */
 
 const menuToggle = document.getElementById("menuToggle");
-
 const navLinks = document.getElementById("navLinks");
 
-
-const closeMobileMenu = () => {
-
-    if (!menuToggle || !navLinks) return;
-
-    navLinks.classList.remove("active");
-
-    menuToggle.innerHTML = `
-        <i data-lucide="menu" aria-hidden="true"></i>
-    `;
-
-    menuToggle.setAttribute("aria-expanded", "false");
-
-    menuToggle.setAttribute("aria-label", "Open navigation menu");
-
-    createIcons();
-};
-
-
-const openMobileMenu = () => {
-
-    if (!menuToggle || !navLinks) return;
-
-    navLinks.classList.add("active");
-
-    menuToggle.innerHTML = `
-        <i data-lucide="x" aria-hidden="true"></i>
-    `;
-
-    menuToggle.setAttribute("aria-expanded", "true");
-
-    menuToggle.setAttribute("aria-label", "Close navigation menu");
-
-    createIcons();
-};
-
-
 if (menuToggle && navLinks) {
+    function closeMobileMenu() {
+        navLinks.classList.remove("active");
 
-    menuToggle.addEventListener("click", () => {
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
 
-        const isOpen = navLinks.classList.contains("active");
+        menuToggle.innerHTML = '<i data-lucide="menu"></i>';
 
-        if (isOpen) {
+        if (typeof lucide !== "undefined") {
+            lucide.createIcons();
+        }
+    }
+
+    function openMobileMenu() {
+        navLinks.classList.add("active");
+
+        menuToggle.setAttribute("aria-expanded", "true");
+        menuToggle.setAttribute("aria-label", "Close navigation menu");
+
+        menuToggle.innerHTML = '<i data-lucide="x"></i>';
+
+        if (typeof lucide !== "undefined") {
+            lucide.createIcons();
+        }
+    }
+
+    menuToggle.addEventListener("click", function (event) {
+        event.stopPropagation();
+
+        if (navLinks.classList.contains("active")) {
             closeMobileMenu();
         } else {
             openMobileMenu();
         }
-
     });
-
 
     // Close menu when a navigation link is selected
-
     navLinks.querySelectorAll("a").forEach(link => {
-
-        link.addEventListener("click", () => {
-            closeMobileMenu();
-        });
-
+        link.addEventListener("click", closeMobileMenu);
     });
 
-
-    // Close menu when clicking outside navigation
-
-    document.addEventListener("click", event => {
-
-        const clickedInsideNavigation =
-            navLinks.contains(event.target) ||
-            menuToggle.contains(event.target);
-
+    // Close menu when clicking outside the navbar
+    document.addEventListener("click", function (event) {
         if (
             navLinks.classList.contains("active") &&
-            !clickedInsideNavigation
+            !event.target.closest(".navbar")
         ) {
             closeMobileMenu();
         }
-
     });
-
 
     // Close menu when Escape is pressed
-
-    document.addEventListener("keydown", event => {
-
-        if (
-            event.key === "Escape" &&
-            navLinks.classList.contains("active")
-        ) {
-
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
             closeMobileMenu();
-
-            menuToggle.focus();
-
         }
-
     });
 
-
-    // Close mobile menu when returning to desktop layout
-
-    window.addEventListener("resize", () => {
-
+    // Close menu when returning to desktop width
+    window.addEventListener("resize", function () {
         if (window.innerWidth > 768) {
             closeMobileMenu();
         }
-
     });
-
 }
 
 
